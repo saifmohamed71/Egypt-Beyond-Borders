@@ -1,0 +1,4899 @@
+[
+  {
+    "id": "ginger-mummy-poster",
+    "artifactId": "ginger-mummy",
+    "name": "ملصق «المومياء ذات الشعر الأحمر (جينجر)»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "ginger-mummy-bookmark",
+    "artifactId": "ginger-mummy",
+    "name": "علامة كتاب «المومياء ذات الشعر الأحمر (جينجر)»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "ginger-mummy-magnet",
+    "artifactId": "ginger-mummy",
+    "name": "مغناطيس تذكاري «المومياء ذات الشعر الأحمر (جينجر)»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "naqada-poster",
+    "artifactId": "naqada",
+    "name": "ملصق «فخار نقادة الأثري»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "naqada-bookmark",
+    "artifactId": "naqada",
+    "name": "علامة كتاب «فخار نقادة الأثري»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "naqada-magnet",
+    "artifactId": "naqada",
+    "name": "مغناطيس تذكاري «فخار نقادة الأثري»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "hierakonpolis-poster",
+    "artifactId": "hierakonpolis",
+    "name": "ملصق «الكوم الأحمر (نخن)»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "hierakonpolis-bookmark",
+    "artifactId": "hierakonpolis",
+    "name": "علامة كتاب «الكوم الأحمر (نخن)»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "hierakonpolis-magnet",
+    "artifactId": "hierakonpolis",
+    "name": "مغناطيس تذكاري «الكوم الأحمر (نخن)»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "merimde-poster",
+    "artifactId": "merimde",
+    "name": "ملصق «مريمدة بني سلامة»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "merimde-bookmark",
+    "artifactId": "merimde",
+    "name": "علامة كتاب «مريمدة بني سلامة»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "merimde-magnet",
+    "artifactId": "merimde",
+    "name": "مغناطيس تذكاري «مريمدة بني سلامة»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "narmer-palette-poster",
+    "artifactId": "narmer-palette",
+    "name": "ملصق «لوحة نارمر»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "narmer-palette-bookmark",
+    "artifactId": "narmer-palette",
+    "name": "علامة كتاب «لوحة نارمر»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "narmer-palette-magnet",
+    "artifactId": "narmer-palette",
+    "name": "مغناطيس تذكاري «لوحة نارمر»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "umm-el-qaab-poster",
+    "artifactId": "umm-el-qaab",
+    "name": "ملصق «مقابر الملوك الأوائل (أم القعاب)»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "umm-el-qaab-bookmark",
+    "artifactId": "umm-el-qaab",
+    "name": "علامة كتاب «مقابر الملوك الأوائل (أم القعاب)»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "umm-el-qaab-magnet",
+    "artifactId": "umm-el-qaab",
+    "name": "مغناطيس تذكاري «مقابر الملوك الأوائل (أم القعاب)»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "saqqara-mastabas-poster",
+    "artifactId": "saqqara-mastabas",
+    "name": "ملصق «مصاطب سقارة المبكرة»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "saqqara-mastabas-bookmark",
+    "artifactId": "saqqara-mastabas",
+    "name": "علامة كتاب «مصاطب سقارة المبكرة»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "saqqara-mastabas-magnet",
+    "artifactId": "saqqara-mastabas",
+    "name": "مغناطيس تذكاري «مصاطب سقارة المبكرة»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "great-pyramid-poster",
+    "artifactId": "great-pyramid",
+    "name": "ملصق «الهرم الأكبر (خوفو)»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "great-pyramid-bookmark",
+    "artifactId": "great-pyramid",
+    "name": "علامة كتاب «الهرم الأكبر (خوفو)»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "great-pyramid-magnet",
+    "artifactId": "great-pyramid",
+    "name": "مغناطيس تذكاري «الهرم الأكبر (خوفو)»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "khafre-pyramid-poster",
+    "artifactId": "khafre-pyramid",
+    "name": "ملصق «هرم خفرع»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "khafre-pyramid-bookmark",
+    "artifactId": "khafre-pyramid",
+    "name": "علامة كتاب «هرم خفرع»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "khafre-pyramid-magnet",
+    "artifactId": "khafre-pyramid",
+    "name": "مغناطيس تذكاري «هرم خفرع»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "menkaure-pyramid-poster",
+    "artifactId": "menkaure-pyramid",
+    "name": "ملصق «هرم منكاورع»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "menkaure-pyramid-bookmark",
+    "artifactId": "menkaure-pyramid",
+    "name": "علامة كتاب «هرم منكاورع»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "menkaure-pyramid-magnet",
+    "artifactId": "menkaure-pyramid",
+    "name": "مغناطيس تذكاري «هرم منكاورع»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "great-sphinx-poster",
+    "artifactId": "great-sphinx",
+    "name": "ملصق «أبو الهول»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "great-sphinx-bookmark",
+    "artifactId": "great-sphinx",
+    "name": "علامة كتاب «أبو الهول»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "great-sphinx-magnet",
+    "artifactId": "great-sphinx",
+    "name": "مغناطيس تذكاري «أبو الهول»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "step-pyramid-poster",
+    "artifactId": "step-pyramid",
+    "name": "ملصق «هرم زوسر المدرّج»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "step-pyramid-bookmark",
+    "artifactId": "step-pyramid",
+    "name": "علامة كتاب «هرم زوسر المدرّج»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "step-pyramid-magnet",
+    "artifactId": "step-pyramid",
+    "name": "مغناطيس تذكاري «هرم زوسر المدرّج»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "bent-pyramid-poster",
+    "artifactId": "bent-pyramid",
+    "name": "ملصق «الهرم المنحني (سنفرو)»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "bent-pyramid-bookmark",
+    "artifactId": "bent-pyramid",
+    "name": "علامة كتاب «الهرم المنحني (سنفرو)»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "bent-pyramid-magnet",
+    "artifactId": "bent-pyramid",
+    "name": "مغناطيس تذكاري «الهرم المنحني (سنفرو)»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "seated-scribe-poster",
+    "artifactId": "seated-scribe",
+    "name": "ملصق «الكاتب الجالس»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "seated-scribe-bookmark",
+    "artifactId": "seated-scribe",
+    "name": "علامة كتاب «الكاتب الجالس»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "seated-scribe-magnet",
+    "artifactId": "seated-scribe",
+    "name": "مغناطيس تذكاري «الكاتب الجالس»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "mentuhotep-temple-poster",
+    "artifactId": "mentuhotep-temple",
+    "name": "ملصق «معبد منتوحتب الثاني»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "mentuhotep-temple-bookmark",
+    "artifactId": "mentuhotep-temple",
+    "name": "علامة كتاب «معبد منتوحتب الثاني»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "mentuhotep-temple-magnet",
+    "artifactId": "mentuhotep-temple",
+    "name": "مغناطيس تذكاري «معبد منتوحتب الثاني»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "white-chapel-poster",
+    "artifactId": "white-chapel",
+    "name": "ملصق «المقصورة البيضاء (سنوسرت الأول)»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "white-chapel-bookmark",
+    "artifactId": "white-chapel",
+    "name": "علامة كتاب «المقصورة البيضاء (سنوسرت الأول)»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "white-chapel-magnet",
+    "artifactId": "white-chapel",
+    "name": "مغناطيس تذكاري «المقصورة البيضاء (سنوسرت الأول)»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "hawara-pyramid-poster",
+    "artifactId": "hawara-pyramid",
+    "name": "ملصق «هرم أمنمحات الثالث بالهوارة»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "hawara-pyramid-bookmark",
+    "artifactId": "hawara-pyramid",
+    "name": "علامة كتاب «هرم أمنمحات الثالث بالهوارة»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "hawara-pyramid-magnet",
+    "artifactId": "hawara-pyramid",
+    "name": "مغناطيس تذكاري «هرم أمنمحات الثالث بالهوارة»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "beni-hasan-poster",
+    "artifactId": "beni-hasan",
+    "name": "ملصق «مقابر بني حسن»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "beni-hasan-bookmark",
+    "artifactId": "beni-hasan",
+    "name": "علامة كتاب «مقابر بني حسن»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "beni-hasan-magnet",
+    "artifactId": "beni-hasan",
+    "name": "مغناطيس تذكاري «مقابر بني حسن»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "karnak-poster",
+    "artifactId": "karnak",
+    "name": "ملصق «معبد الكرنك»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "karnak-bookmark",
+    "artifactId": "karnak",
+    "name": "علامة كتاب «معبد الكرنك»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "karnak-magnet",
+    "artifactId": "karnak",
+    "name": "مغناطيس تذكاري «معبد الكرنك»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "luxor-temple-poster",
+    "artifactId": "luxor-temple",
+    "name": "ملصق «معبد الأقصر»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "luxor-temple-bookmark",
+    "artifactId": "luxor-temple",
+    "name": "علامة كتاب «معبد الأقصر»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "luxor-temple-magnet",
+    "artifactId": "luxor-temple",
+    "name": "مغناطيس تذكاري «معبد الأقصر»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "valley-of-kings-poster",
+    "artifactId": "valley-of-kings",
+    "name": "ملصق «وادي الملوك»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "valley-of-kings-bookmark",
+    "artifactId": "valley-of-kings",
+    "name": "علامة كتاب «وادي الملوك»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "valley-of-kings-magnet",
+    "artifactId": "valley-of-kings",
+    "name": "مغناطيس تذكاري «وادي الملوك»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "hatshepsut-temple-poster",
+    "artifactId": "hatshepsut-temple",
+    "name": "ملصق «معبد حتشبسوت»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "hatshepsut-temple-bookmark",
+    "artifactId": "hatshepsut-temple",
+    "name": "علامة كتاب «معبد حتشبسوت»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "hatshepsut-temple-magnet",
+    "artifactId": "hatshepsut-temple",
+    "name": "مغناطيس تذكاري «معبد حتشبسوت»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "ramesseum-poster",
+    "artifactId": "ramesseum",
+    "name": "ملصق «الرمسيوم»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "ramesseum-bookmark",
+    "artifactId": "ramesseum",
+    "name": "علامة كتاب «الرمسيوم»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "ramesseum-magnet",
+    "artifactId": "ramesseum",
+    "name": "مغناطيس تذكاري «الرمسيوم»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "medinet-habu-poster",
+    "artifactId": "medinet-habu",
+    "name": "ملصق «معبد مدينة هابو»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "medinet-habu-bookmark",
+    "artifactId": "medinet-habu",
+    "name": "علامة كتاب «معبد مدينة هابو»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "medinet-habu-magnet",
+    "artifactId": "medinet-habu",
+    "name": "مغناطيس تذكاري «معبد مدينة هابو»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "abu-simbel-poster",
+    "artifactId": "abu-simbel",
+    "name": "ملصق «معبد أبو سمبل»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "abu-simbel-bookmark",
+    "artifactId": "abu-simbel",
+    "name": "علامة كتاب «معبد أبو سمبل»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "abu-simbel-magnet",
+    "artifactId": "abu-simbel",
+    "name": "مغناطيس تذكاري «معبد أبو سمبل»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "tutankhamun-mask-poster",
+    "artifactId": "tutankhamun-mask",
+    "name": "ملصق «القناع الذهبي لتوت عنخ آمون»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "tutankhamun-mask-bookmark",
+    "artifactId": "tutankhamun-mask",
+    "name": "علامة كتاب «القناع الذهبي لتوت عنخ آمون»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "tutankhamun-mask-magnet",
+    "artifactId": "tutankhamun-mask",
+    "name": "مغناطيس تذكاري «القناع الذهبي لتوت عنخ آمون»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "ramesses-ii-triad-poster",
+    "artifactId": "ramesses-ii-triad",
+    "name": "ملصق «رمسيس الثاني بين آمون وموت»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "ramesses-ii-triad-bookmark",
+    "artifactId": "ramesses-ii-triad",
+    "name": "علامة كتاب «رمسيس الثاني بين آمون وموت»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "ramesses-ii-triad-magnet",
+    "artifactId": "ramesses-ii-triad",
+    "name": "مغناطيس تذكاري «رمسيس الثاني بين آمون وموت»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "luxor-obelisk-paris-poster",
+    "artifactId": "luxor-obelisk-paris",
+    "name": "ملصق «مسلة الأقصر (باريس)»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "luxor-obelisk-paris-bookmark",
+    "artifactId": "luxor-obelisk-paris",
+    "name": "علامة كتاب «مسلة الأقصر (باريس)»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "luxor-obelisk-paris-magnet",
+    "artifactId": "luxor-obelisk-paris",
+    "name": "مغناطيس تذكاري «مسلة الأقصر (باريس)»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "cleopatras-needle-poster",
+    "artifactId": "cleopatras-needle",
+    "name": "ملصق «مسلة كليوباترا (لندن)»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "cleopatras-needle-bookmark",
+    "artifactId": "cleopatras-needle",
+    "name": "علامة كتاب «مسلة كليوباترا (لندن)»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "cleopatras-needle-magnet",
+    "artifactId": "cleopatras-needle",
+    "name": "مغناطيس تذكاري «مسلة كليوباترا (لندن)»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "hibis-temple-poster",
+    "artifactId": "hibis-temple",
+    "name": "ملصق «معبد هيبس»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "hibis-temple-bookmark",
+    "artifactId": "hibis-temple",
+    "name": "علامة كتاب «معبد هيبس»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "hibis-temple-magnet",
+    "artifactId": "hibis-temple",
+    "name": "مغناطيس تذكاري «معبد هيبس»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "siwa-aghurmi-poster",
+    "artifactId": "siwa-aghurmi",
+    "name": "ملصق «معبد آمون بسيوة (أغورمي)»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "siwa-aghurmi-bookmark",
+    "artifactId": "siwa-aghurmi",
+    "name": "علامة كتاب «معبد آمون بسيوة (أغورمي)»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "siwa-aghurmi-magnet",
+    "artifactId": "siwa-aghurmi",
+    "name": "مغناطيس تذكاري «معبد آمون بسيوة (أغورمي)»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "sais-poster",
+    "artifactId": "sais",
+    "name": "ملصق «موقع صا الحجر (سايس)»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "sais-bookmark",
+    "artifactId": "sais",
+    "name": "علامة كتاب «موقع صا الحجر (سايس)»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "sais-magnet",
+    "artifactId": "sais",
+    "name": "مغناطيس تذكاري «موقع صا الحجر (سايس)»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "rosetta-stone-poster",
+    "artifactId": "rosetta-stone",
+    "name": "ملصق «حجر رشيد»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "rosetta-stone-bookmark",
+    "artifactId": "rosetta-stone",
+    "name": "علامة كتاب «حجر رشيد»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "rosetta-stone-magnet",
+    "artifactId": "rosetta-stone",
+    "name": "مغناطيس تذكاري «حجر رشيد»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "edfu-temple-poster",
+    "artifactId": "edfu-temple",
+    "name": "ملصق «معبد إدفو (حورس)»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "edfu-temple-bookmark",
+    "artifactId": "edfu-temple",
+    "name": "علامة كتاب «معبد إدفو (حورس)»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "edfu-temple-magnet",
+    "artifactId": "edfu-temple",
+    "name": "مغناطيس تذكاري «معبد إدفو (حورس)»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "philae-temple-poster",
+    "artifactId": "philae-temple",
+    "name": "ملصق «معبد فيلة (إيزيس)»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "philae-temple-bookmark",
+    "artifactId": "philae-temple",
+    "name": "علامة كتاب «معبد فيلة (إيزيس)»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "philae-temple-magnet",
+    "artifactId": "philae-temple",
+    "name": "مغناطيس تذكاري «معبد فيلة (إيزيس)»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "kom-ombo-poster",
+    "artifactId": "kom-ombo",
+    "name": "ملصق «معبد كوم أمبو»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "kom-ombo-bookmark",
+    "artifactId": "kom-ombo",
+    "name": "علامة كتاب «معبد كوم أمبو»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "kom-ombo-magnet",
+    "artifactId": "kom-ombo",
+    "name": "مغناطيس تذكاري «معبد كوم أمبو»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "dendera-temple-poster",
+    "artifactId": "dendera-temple",
+    "name": "ملصق «معبد دندرة (حتحور)»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "dendera-temple-bookmark",
+    "artifactId": "dendera-temple",
+    "name": "علامة كتاب «معبد دندرة (حتحور)»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "dendera-temple-magnet",
+    "artifactId": "dendera-temple",
+    "name": "مغناطيس تذكاري «معبد دندرة (حتحور)»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "dendera-zodiac-poster",
+    "artifactId": "dendera-zodiac",
+    "name": "ملصق «زودياك دندرة»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "dendera-zodiac-bookmark",
+    "artifactId": "dendera-zodiac",
+    "name": "علامة كتاب «زودياك دندرة»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "dendera-zodiac-magnet",
+    "artifactId": "dendera-zodiac",
+    "name": "مغناطيس تذكاري «زودياك دندرة»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "petosiris-tomb-poster",
+    "artifactId": "petosiris-tomb",
+    "name": "ملصق «مقبرة بيتوزيريس»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "petosiris-tomb-bookmark",
+    "artifactId": "petosiris-tomb",
+    "name": "علامة كتاب «مقبرة بيتوزيريس»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "petosiris-tomb-magnet",
+    "artifactId": "petosiris-tomb",
+    "name": "مغناطيس تذكاري «مقبرة بيتوزيريس»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "pompeys-pillar-poster",
+    "artifactId": "pompeys-pillar",
+    "name": "ملصق «عمود السواري»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "pompeys-pillar-bookmark",
+    "artifactId": "pompeys-pillar",
+    "name": "علامة كتاب «عمود السواري»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "pompeys-pillar-magnet",
+    "artifactId": "pompeys-pillar",
+    "name": "مغناطيس تذكاري «عمود السواري»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "kom-el-shoqafa-poster",
+    "artifactId": "kom-el-shoqafa",
+    "name": "ملصق «كتاكومبات كوم الشقافة»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "kom-el-shoqafa-bookmark",
+    "artifactId": "kom-el-shoqafa",
+    "name": "علامة كتاب «كتاكومبات كوم الشقافة»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "kom-el-shoqafa-magnet",
+    "artifactId": "kom-el-shoqafa",
+    "name": "مغناطيس تذكاري «كتاكومبات كوم الشقافة»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "kom-el-dikka-poster",
+    "artifactId": "kom-el-dikka",
+    "name": "ملصق «المسرح الروماني (كوم الدكة)»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "kom-el-dikka-bookmark",
+    "artifactId": "kom-el-dikka",
+    "name": "علامة كتاب «المسرح الروماني (كوم الدكة)»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "kom-el-dikka-magnet",
+    "artifactId": "kom-el-dikka",
+    "name": "مغناطيس تذكاري «المسرح الروماني (كوم الدكة)»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "babylon-fortress-poster",
+    "artifactId": "babylon-fortress",
+    "name": "ملصق «حصن بابليون»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "babylon-fortress-bookmark",
+    "artifactId": "babylon-fortress",
+    "name": "علامة كتاب «حصن بابليون»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "babylon-fortress-magnet",
+    "artifactId": "babylon-fortress",
+    "name": "مغناطيس تذكاري «حصن بابليون»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "bahariya-mummies-poster",
+    "artifactId": "bahariya-mummies",
+    "name": "ملصق «مومياوات الواحات البحرية (الوادي الذهبي)»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "bahariya-mummies-bookmark",
+    "artifactId": "bahariya-mummies",
+    "name": "علامة كتاب «مومياوات الواحات البحرية (الوادي الذهبي)»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "bahariya-mummies-magnet",
+    "artifactId": "bahariya-mummies",
+    "name": "مغناطيس تذكاري «مومياوات الواحات البحرية (الوادي الذهبي)»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "hanging-church-poster",
+    "artifactId": "hanging-church",
+    "name": "ملصق «الكنيسة المعلّقة»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "hanging-church-bookmark",
+    "artifactId": "hanging-church",
+    "name": "علامة كتاب «الكنيسة المعلّقة»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "hanging-church-magnet",
+    "artifactId": "hanging-church",
+    "name": "مغناطيس تذكاري «الكنيسة المعلّقة»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "abu-serga-poster",
+    "artifactId": "abu-serga",
+    "name": "ملصق «كنيسة أبو سرجة»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "abu-serga-bookmark",
+    "artifactId": "abu-serga",
+    "name": "علامة كتاب «كنيسة أبو سرجة»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "abu-serga-magnet",
+    "artifactId": "abu-serga",
+    "name": "مغناطيس تذكاري «كنيسة أبو سرجة»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "coptic-museum-poster",
+    "artifactId": "coptic-museum",
+    "name": "ملصق «المتحف القبطي»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "coptic-museum-bookmark",
+    "artifactId": "coptic-museum",
+    "name": "علامة كتاب «المتحف القبطي»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "coptic-museum-magnet",
+    "artifactId": "coptic-museum",
+    "name": "مغناطيس تذكاري «المتحف القبطي»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "wadi-natrun-poster",
+    "artifactId": "wadi-natrun",
+    "name": "ملصق «أديرة وادي النطرون»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "wadi-natrun-bookmark",
+    "artifactId": "wadi-natrun",
+    "name": "علامة كتاب «أديرة وادي النطرون»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "wadi-natrun-magnet",
+    "artifactId": "wadi-natrun",
+    "name": "مغناطيس تذكاري «أديرة وادي النطرون»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "st-anthony-monastery-poster",
+    "artifactId": "st-anthony-monastery",
+    "name": "ملصق «دير الأنبا أنطونيوس»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "st-anthony-monastery-bookmark",
+    "artifactId": "st-anthony-monastery",
+    "name": "علامة كتاب «دير الأنبا أنطونيوس»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "st-anthony-monastery-magnet",
+    "artifactId": "st-anthony-monastery",
+    "name": "مغناطيس تذكاري «دير الأنبا أنطونيوس»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "abu-mena-poster",
+    "artifactId": "abu-mena",
+    "name": "ملصق «مدينة أبو مينا الأثرية»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "abu-mena-bookmark",
+    "artifactId": "abu-mena",
+    "name": "علامة كتاب «مدينة أبو مينا الأثرية»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "abu-mena-magnet",
+    "artifactId": "abu-mena",
+    "name": "مغناطيس تذكاري «مدينة أبو مينا الأثرية»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "amr-mosque-poster",
+    "artifactId": "amr-mosque",
+    "name": "ملصق «جامع عمرو بن العاص»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "amr-mosque-bookmark",
+    "artifactId": "amr-mosque",
+    "name": "علامة كتاب «جامع عمرو بن العاص»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "amr-mosque-magnet",
+    "artifactId": "amr-mosque",
+    "name": "مغناطيس تذكاري «جامع عمرو بن العاص»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "ibn-tulun-poster",
+    "artifactId": "ibn-tulun",
+    "name": "ملصق «جامع أحمد بن طولون»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "ibn-tulun-bookmark",
+    "artifactId": "ibn-tulun",
+    "name": "علامة كتاب «جامع أحمد بن طولون»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "ibn-tulun-magnet",
+    "artifactId": "ibn-tulun",
+    "name": "مغناطيس تذكاري «جامع أحمد بن طولون»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "al-azhar-mosque-poster",
+    "artifactId": "al-azhar-mosque",
+    "name": "ملصق «جامع الأزهر»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "al-azhar-mosque-bookmark",
+    "artifactId": "al-azhar-mosque",
+    "name": "علامة كتاب «جامع الأزهر»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "al-azhar-mosque-magnet",
+    "artifactId": "al-azhar-mosque",
+    "name": "مغناطيس تذكاري «جامع الأزهر»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "al-hakim-mosque-poster",
+    "artifactId": "al-hakim-mosque",
+    "name": "ملصق «جامع الحاكم بأمر الله»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "al-hakim-mosque-bookmark",
+    "artifactId": "al-hakim-mosque",
+    "name": "علامة كتاب «جامع الحاكم بأمر الله»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "al-hakim-mosque-magnet",
+    "artifactId": "al-hakim-mosque",
+    "name": "مغناطيس تذكاري «جامع الحاكم بأمر الله»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "saladin-citadel-poster",
+    "artifactId": "saladin-citadel",
+    "name": "ملصق «قلعة صلاح الدين»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "saladin-citadel-bookmark",
+    "artifactId": "saladin-citadel",
+    "name": "علامة كتاب «قلعة صلاح الدين»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "saladin-citadel-magnet",
+    "artifactId": "saladin-citadel",
+    "name": "مغناطيس تذكاري «قلعة صلاح الدين»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "sultan-hassan-poster",
+    "artifactId": "sultan-hassan",
+    "name": "ملصق «مسجد ومدرسة السلطان حسن»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "sultan-hassan-bookmark",
+    "artifactId": "sultan-hassan",
+    "name": "علامة كتاب «مسجد ومدرسة السلطان حسن»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "sultan-hassan-magnet",
+    "artifactId": "sultan-hassan",
+    "name": "مغناطيس تذكاري «مسجد ومدرسة السلطان حسن»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "qaitbay-citadel-poster",
+    "artifactId": "qaitbay-citadel",
+    "name": "ملصق «قلعة قايتباي»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "qaitbay-citadel-bookmark",
+    "artifactId": "qaitbay-citadel",
+    "name": "علامة كتاب «قلعة قايتباي»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "qaitbay-citadel-magnet",
+    "artifactId": "qaitbay-citadel",
+    "name": "مغناطيس تذكاري «قلعة قايتباي»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "islamic-art-museum-poster",
+    "artifactId": "islamic-art-museum",
+    "name": "ملصق «متحف الفن الإسلامي»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "islamic-art-museum-bookmark",
+    "artifactId": "islamic-art-museum",
+    "name": "علامة كتاب «متحف الفن الإسلامي»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "islamic-art-museum-magnet",
+    "artifactId": "islamic-art-museum",
+    "name": "مغناطيس تذكاري «متحف الفن الإسلامي»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "muhammad-ali-mosque-poster",
+    "artifactId": "muhammad-ali-mosque",
+    "name": "ملصق «مسجد محمد علي»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "muhammad-ali-mosque-bookmark",
+    "artifactId": "muhammad-ali-mosque",
+    "name": "علامة كتاب «مسجد محمد علي»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "muhammad-ali-mosque-magnet",
+    "artifactId": "muhammad-ali-mosque",
+    "name": "مغناطيس تذكاري «مسجد محمد علي»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "abdeen-palace-poster",
+    "artifactId": "abdeen-palace",
+    "name": "ملصق «قصر عابدين»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "abdeen-palace-bookmark",
+    "artifactId": "abdeen-palace",
+    "name": "علامة كتاب «قصر عابدين»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "abdeen-palace-magnet",
+    "artifactId": "abdeen-palace",
+    "name": "مغناطيس تذكاري «قصر عابدين»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "manial-palace-poster",
+    "artifactId": "manial-palace",
+    "name": "ملصق «قصر المنيل»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "manial-palace-bookmark",
+    "artifactId": "manial-palace",
+    "name": "علامة كتاب «قصر المنيل»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "manial-palace-magnet",
+    "artifactId": "manial-palace",
+    "name": "مغناطيس تذكاري «قصر المنيل»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "montaza-palace-poster",
+    "artifactId": "montaza-palace",
+    "name": "ملصق «قصر المنتزه»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "montaza-palace-bookmark",
+    "artifactId": "montaza-palace",
+    "name": "علامة كتاب «قصر المنتزه»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "montaza-palace-magnet",
+    "artifactId": "montaza-palace",
+    "name": "مغناطيس تذكاري «قصر المنتزه»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "egyptian-museum-tahrir-poster",
+    "artifactId": "egyptian-museum-tahrir",
+    "name": "ملصق «مبنى المتحف المصري بالتحرير (1902)»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "egyptian-museum-tahrir-bookmark",
+    "artifactId": "egyptian-museum-tahrir",
+    "name": "علامة كتاب «مبنى المتحف المصري بالتحرير (1902)»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "egyptian-museum-tahrir-magnet",
+    "artifactId": "egyptian-museum-tahrir",
+    "name": "مغناطيس تذكاري «مبنى المتحف المصري بالتحرير (1902)»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "ramses-station-poster",
+    "artifactId": "ramses-station",
+    "name": "ملصق «محطة مصر (رمسيس)»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "ramses-station-bookmark",
+    "artifactId": "ramses-station",
+    "name": "علامة كتاب «محطة مصر (رمسيس)»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "ramses-station-magnet",
+    "artifactId": "ramses-station",
+    "name": "مغناطيس تذكاري «محطة مصر (رمسيس)»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "suez-canal-1869-poster",
+    "artifactId": "suez-canal-1869",
+    "name": "ملصق «قناة السويس (افتُتحت 1869)»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "suez-canal-1869-bookmark",
+    "artifactId": "suez-canal-1869",
+    "name": "علامة كتاب «قناة السويس (افتُتحت 1869)»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "suez-canal-1869-magnet",
+    "artifactId": "suez-canal-1869",
+    "name": "مغناطيس تذكاري «قناة السويس (افتُتحت 1869)»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "baron-empain-poster",
+    "artifactId": "baron-empain",
+    "name": "ملصق «قصر البارون إمبان»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "baron-empain-bookmark",
+    "artifactId": "baron-empain",
+    "name": "علامة كتاب «قصر البارون إمبان»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "baron-empain-magnet",
+    "artifactId": "baron-empain",
+    "name": "مغناطيس تذكاري «قصر البارون إمبان»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "aswan-high-dam-poster",
+    "artifactId": "aswan-high-dam",
+    "name": "ملصق «السد العالي»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "aswan-high-dam-bookmark",
+    "artifactId": "aswan-high-dam",
+    "name": "علامة كتاب «السد العالي»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "aswan-high-dam-magnet",
+    "artifactId": "aswan-high-dam",
+    "name": "مغناطيس تذكاري «السد العالي»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "new-suez-canal-poster",
+    "artifactId": "new-suez-canal",
+    "name": "ملصق «قناة السويس الجديدة»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "new-suez-canal-bookmark",
+    "artifactId": "new-suez-canal",
+    "name": "علامة كتاب «قناة السويس الجديدة»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "new-suez-canal-magnet",
+    "artifactId": "new-suez-canal",
+    "name": "مغناطيس تذكاري «قناة السويس الجديدة»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "cairo-tower-poster",
+    "artifactId": "cairo-tower",
+    "name": "ملصق «برج القاهرة»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "cairo-tower-bookmark",
+    "artifactId": "cairo-tower",
+    "name": "علامة كتاب «برج القاهرة»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "cairo-tower-magnet",
+    "artifactId": "cairo-tower",
+    "name": "مغناطيس تذكاري «برج القاهرة»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "cairo-opera-house-poster",
+    "artifactId": "cairo-opera-house",
+    "name": "ملصق «دار الأوبرا المصرية»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "cairo-opera-house-bookmark",
+    "artifactId": "cairo-opera-house",
+    "name": "علامة كتاب «دار الأوبرا المصرية»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "cairo-opera-house-magnet",
+    "artifactId": "cairo-opera-house",
+    "name": "مغناطيس تذكاري «دار الأوبرا المصرية»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "bibliotheca-alexandrina-poster",
+    "artifactId": "bibliotheca-alexandrina",
+    "name": "ملصق «مكتبة الإسكندرية»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "bibliotheca-alexandrina-bookmark",
+    "artifactId": "bibliotheca-alexandrina",
+    "name": "علامة كتاب «مكتبة الإسكندرية»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "bibliotheca-alexandrina-magnet",
+    "artifactId": "bibliotheca-alexandrina",
+    "name": "مغناطيس تذكاري «مكتبة الإسكندرية»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "nmec-poster",
+    "artifactId": "nmec",
+    "name": "ملصق «المتحف القومي للحضارة المصرية»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "nmec-bookmark",
+    "artifactId": "nmec",
+    "name": "علامة كتاب «المتحف القومي للحضارة المصرية»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "nmec-magnet",
+    "artifactId": "nmec",
+    "name": "مغناطيس تذكاري «المتحف القومي للحضارة المصرية»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "grand-egyptian-museum-poster",
+    "artifactId": "grand-egyptian-museum",
+    "name": "ملصق «المتحف المصري الكبير»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "grand-egyptian-museum-bookmark",
+    "artifactId": "grand-egyptian-museum",
+    "name": "علامة كتاب «المتحف المصري الكبير»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "grand-egyptian-museum-magnet",
+    "artifactId": "grand-egyptian-museum",
+    "name": "مغناطيس تذكاري «المتحف المصري الكبير»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "new-capital-poster",
+    "artifactId": "new-capital",
+    "name": "ملصق «العاصمة الإدارية الجديدة»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "new-capital-bookmark",
+    "artifactId": "new-capital",
+    "name": "علامة كتاب «العاصمة الإدارية الجديدة»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "new-capital-magnet",
+    "artifactId": "new-capital",
+    "name": "مغناطيس تذكاري «العاصمة الإدارية الجديدة»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "maadi-poster",
+    "artifactId": "maadi",
+    "name": "ملصق «موقع المعادي (ما قبل الأسرات)»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "maadi-bookmark",
+    "artifactId": "maadi",
+    "name": "علامة كتاب «موقع المعادي (ما قبل الأسرات)»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "maadi-magnet",
+    "artifactId": "maadi",
+    "name": "مغناطيس تذكاري «موقع المعادي (ما قبل الأسرات)»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "badari-poster",
+    "artifactId": "badari",
+    "name": "ملصق «حضارة البداري»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "badari-bookmark",
+    "artifactId": "badari",
+    "name": "علامة كتاب «حضارة البداري»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "badari-magnet",
+    "artifactId": "badari",
+    "name": "مغناطيس تذكاري «حضارة البداري»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "nabta-playa-poster",
+    "artifactId": "nabta-playa",
+    "name": "ملصق «نبتة بلايا (دائرة الأحجار)»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "nabta-playa-bookmark",
+    "artifactId": "nabta-playa",
+    "name": "علامة كتاب «نبتة بلايا (دائرة الأحجار)»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "nabta-playa-magnet",
+    "artifactId": "nabta-playa",
+    "name": "مغناطيس تذكاري «نبتة بلايا (دائرة الأحجار)»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "el-omari-poster",
+    "artifactId": "el-omari",
+    "name": "ملصق «موقع العمري»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "el-omari-bookmark",
+    "artifactId": "el-omari",
+    "name": "علامة كتاب «موقع العمري»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "el-omari-magnet",
+    "artifactId": "el-omari",
+    "name": "مغناطيس تذكاري «موقع العمري»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "tarkhan-poster",
+    "artifactId": "tarkhan",
+    "name": "ملصق «جبانة ترخان»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "tarkhan-bookmark",
+    "artifactId": "tarkhan",
+    "name": "علامة كتاب «جبانة ترخان»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "tarkhan-magnet",
+    "artifactId": "tarkhan",
+    "name": "مغناطيس تذكاري «جبانة ترخان»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "helwan-necropolis-poster",
+    "artifactId": "helwan-necropolis",
+    "name": "ملصق «جبانة حلوان (العصر العتيق)»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "helwan-necropolis-bookmark",
+    "artifactId": "helwan-necropolis",
+    "name": "علامة كتاب «جبانة حلوان (العصر العتيق)»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "helwan-necropolis-magnet",
+    "artifactId": "helwan-necropolis",
+    "name": "مغناطيس تذكاري «جبانة حلوان (العصر العتيق)»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "shunet-el-zebib-poster",
+    "artifactId": "shunet-el-zebib",
+    "name": "ملصق «شونة الزبيب»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "shunet-el-zebib-bookmark",
+    "artifactId": "shunet-el-zebib",
+    "name": "علامة كتاب «شونة الزبيب»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "shunet-el-zebib-magnet",
+    "artifactId": "shunet-el-zebib",
+    "name": "مغناطيس تذكاري «شونة الزبيب»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "abusir-poster",
+    "artifactId": "abusir",
+    "name": "ملصق «أهرامات أبو صير»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "abusir-bookmark",
+    "artifactId": "abusir",
+    "name": "علامة كتاب «أهرامات أبو صير»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "abusir-magnet",
+    "artifactId": "abusir",
+    "name": "مغناطيس تذكاري «أهرامات أبو صير»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "meidum-poster",
+    "artifactId": "meidum",
+    "name": "ملصق «هرم ميدوم»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "meidum-bookmark",
+    "artifactId": "meidum",
+    "name": "علامة كتاب «هرم ميدوم»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "meidum-magnet",
+    "artifactId": "meidum",
+    "name": "مغناطيس تذكاري «هرم ميدوم»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "red-pyramid-poster",
+    "artifactId": "red-pyramid",
+    "name": "ملصق «الهرم الأحمر (سنفرو)»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "red-pyramid-bookmark",
+    "artifactId": "red-pyramid",
+    "name": "علامة كتاب «الهرم الأحمر (سنفرو)»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "red-pyramid-magnet",
+    "artifactId": "red-pyramid",
+    "name": "مغناطيس تذكاري «الهرم الأحمر (سنفرو)»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "unas-pyramid-poster",
+    "artifactId": "unas-pyramid",
+    "name": "ملصق «هرم أوناس»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "unas-pyramid-bookmark",
+    "artifactId": "unas-pyramid",
+    "name": "علامة كتاب «هرم أوناس»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "unas-pyramid-magnet",
+    "artifactId": "unas-pyramid",
+    "name": "مغناطيس تذكاري «هرم أوناس»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "mastaba-ti-poster",
+    "artifactId": "mastaba-ti",
+    "name": "ملصق «مصطبة تي»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "mastaba-ti-bookmark",
+    "artifactId": "mastaba-ti",
+    "name": "علامة كتاب «مصطبة تي»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "mastaba-ti-magnet",
+    "artifactId": "mastaba-ti",
+    "name": "مغناطيس تذكاري «مصطبة تي»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "mereruka-poster",
+    "artifactId": "mereruka",
+    "name": "ملصق «مصطبة مرروكا»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "mereruka-bookmark",
+    "artifactId": "mereruka",
+    "name": "علامة كتاب «مصطبة مرروكا»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "mereruka-magnet",
+    "artifactId": "mereruka",
+    "name": "مغناطيس تذكاري «مصطبة مرروكا»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "solar-boat-poster",
+    "artifactId": "solar-boat",
+    "name": "ملصق «متحف مركب خوفو»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "solar-boat-bookmark",
+    "artifactId": "solar-boat",
+    "name": "علامة كتاب «متحف مركب خوفو»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "solar-boat-magnet",
+    "artifactId": "solar-boat",
+    "name": "مغناطيس تذكاري «متحف مركب خوفو»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "lahun-poster",
+    "artifactId": "lahun",
+    "name": "ملصق «هرم اللاهون (سنوسرت الثاني)»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "lahun-bookmark",
+    "artifactId": "lahun",
+    "name": "علامة كتاب «هرم اللاهون (سنوسرت الثاني)»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "lahun-magnet",
+    "artifactId": "lahun",
+    "name": "مغناطيس تذكاري «هرم اللاهون (سنوسرت الثاني)»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "medinet-madi-poster",
+    "artifactId": "medinet-madi",
+    "name": "ملصق «معبد مدينة ماضي»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "medinet-madi-bookmark",
+    "artifactId": "medinet-madi",
+    "name": "علامة كتاب «معبد مدينة ماضي»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "medinet-madi-magnet",
+    "artifactId": "medinet-madi",
+    "name": "مغناطيس تذكاري «معبد مدينة ماضي»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "meir-tombs-poster",
+    "artifactId": "meir-tombs",
+    "name": "ملصق «مقابر مير»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "meir-tombs-bookmark",
+    "artifactId": "meir-tombs",
+    "name": "علامة كتاب «مقابر مير»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "meir-tombs-magnet",
+    "artifactId": "meir-tombs",
+    "name": "مغناطيس تذكاري «مقابر مير»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "qubbet-el-hawa-poster",
+    "artifactId": "qubbet-el-hawa",
+    "name": "ملصق «مقابر قبة الهوا»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "qubbet-el-hawa-bookmark",
+    "artifactId": "qubbet-el-hawa",
+    "name": "علامة كتاب «مقابر قبة الهوا»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "qubbet-el-hawa-magnet",
+    "artifactId": "qubbet-el-hawa",
+    "name": "مغناطيس تذكاري «مقابر قبة الهوا»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "nefertari-tomb-poster",
+    "artifactId": "nefertari-tomb",
+    "name": "ملصق «مقبرة نفرتاري»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "nefertari-tomb-bookmark",
+    "artifactId": "nefertari-tomb",
+    "name": "علامة كتاب «مقبرة نفرتاري»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "nefertari-tomb-magnet",
+    "artifactId": "nefertari-tomb",
+    "name": "مغناطيس تذكاري «مقبرة نفرتاري»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "colossi-memnon-poster",
+    "artifactId": "colossi-memnon",
+    "name": "ملصق «تمثالا ممنون»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "colossi-memnon-bookmark",
+    "artifactId": "colossi-memnon",
+    "name": "علامة كتاب «تمثالا ممنون»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "colossi-memnon-magnet",
+    "artifactId": "colossi-memnon",
+    "name": "مغناطيس تذكاري «تمثالا ممنون»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "deir-el-medina-poster",
+    "artifactId": "deir-el-medina",
+    "name": "ملصق «قرية دير المدينة»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "deir-el-medina-bookmark",
+    "artifactId": "deir-el-medina",
+    "name": "علامة كتاب «قرية دير المدينة»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "deir-el-medina-magnet",
+    "artifactId": "deir-el-medina",
+    "name": "مغناطيس تذكاري «قرية دير المدينة»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "seti-abydos-poster",
+    "artifactId": "seti-abydos",
+    "name": "ملصق «معبد سيتي الأول بأبيدوس»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "seti-abydos-bookmark",
+    "artifactId": "seti-abydos",
+    "name": "علامة كتاب «معبد سيتي الأول بأبيدوس»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "seti-abydos-magnet",
+    "artifactId": "seti-abydos",
+    "name": "مغناطيس تذكاري «معبد سيتي الأول بأبيدوس»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "amarna-poster",
+    "artifactId": "amarna",
+    "name": "ملصق «تل العمارنة (أخيتاتون)»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "amarna-bookmark",
+    "artifactId": "amarna",
+    "name": "علامة كتاب «تل العمارنة (أخيتاتون)»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "amarna-magnet",
+    "artifactId": "amarna",
+    "name": "مغناطيس تذكاري «تل العمارنة (أخيتاتون)»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "luxor-museum-poster",
+    "artifactId": "luxor-museum",
+    "name": "ملصق «متحف الأقصر»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "luxor-museum-bookmark",
+    "artifactId": "luxor-museum",
+    "name": "علامة كتاب «متحف الأقصر»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "luxor-museum-magnet",
+    "artifactId": "luxor-museum",
+    "name": "مغناطيس تذكاري «متحف الأقصر»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "younger-memnon-poster",
+    "artifactId": "younger-memnon",
+    "name": "ملصق «رأس رمسيس الثاني (ممنون الأصغر)»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "younger-memnon-bookmark",
+    "artifactId": "younger-memnon",
+    "name": "علامة كتاب «رأس رمسيس الثاني (ممنون الأصغر)»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "younger-memnon-magnet",
+    "artifactId": "younger-memnon",
+    "name": "مغناطيس تذكاري «رأس رمسيس الثاني (ممنون الأصغر)»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "serapeum-saqqara-poster",
+    "artifactId": "serapeum-saqqara",
+    "name": "ملصق «سرابيوم سقارة»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "serapeum-saqqara-bookmark",
+    "artifactId": "serapeum-saqqara",
+    "name": "علامة كتاب «سرابيوم سقارة»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "serapeum-saqqara-magnet",
+    "artifactId": "serapeum-saqqara",
+    "name": "مغناطيس تذكاري «سرابيوم سقارة»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "tell-basta-poster",
+    "artifactId": "tell-basta",
+    "name": "ملصق «تل بسطة (بوباستيس)»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "tell-basta-bookmark",
+    "artifactId": "tell-basta",
+    "name": "علامة كتاب «تل بسطة (بوباستيس)»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "tell-basta-magnet",
+    "artifactId": "tell-basta",
+    "name": "مغناطيس تذكاري «تل بسطة (بوباستيس)»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "tanis-poster",
+    "artifactId": "tanis",
+    "name": "ملصق «صان الحجر (تانيس)»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "tanis-bookmark",
+    "artifactId": "tanis",
+    "name": "علامة كتاب «صان الحجر (تانيس)»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "tanis-magnet",
+    "artifactId": "tanis",
+    "name": "مغناطيس تذكاري «صان الحجر (تانيس)»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "esna-temple-poster",
+    "artifactId": "esna-temple",
+    "name": "ملصق «معبد إسنا (خنوم)»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "esna-temple-bookmark",
+    "artifactId": "esna-temple",
+    "name": "علامة كتاب «معبد إسنا (خنوم)»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "esna-temple-magnet",
+    "artifactId": "esna-temple",
+    "name": "مغناطيس تذكاري «معبد إسنا (خنوم)»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "greco-roman-museum-poster",
+    "artifactId": "greco-roman-museum",
+    "name": "ملصق «المتحف اليوناني الروماني»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "greco-roman-museum-bookmark",
+    "artifactId": "greco-roman-museum",
+    "name": "علامة كتاب «المتحف اليوناني الروماني»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "greco-roman-museum-magnet",
+    "artifactId": "greco-roman-museum",
+    "name": "مغناطيس تذكاري «المتحف اليوناني الروماني»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "ashmunein-poster",
+    "artifactId": "ashmunein",
+    "name": "ملصق «الأشمونين (هرموبوليس)»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "ashmunein-bookmark",
+    "artifactId": "ashmunein",
+    "name": "علامة كتاب «الأشمونين (هرموبوليس)»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "ashmunein-magnet",
+    "artifactId": "ashmunein",
+    "name": "مغناطيس تذكاري «الأشمونين (هرموبوليس)»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "qasr-qarun-poster",
+    "artifactId": "qasr-qarun",
+    "name": "ملصق «قصر قارون (ديونيسياس)»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "qasr-qarun-bookmark",
+    "artifactId": "qasr-qarun",
+    "name": "علامة كتاب «قصر قارون (ديونيسياس)»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "qasr-qarun-magnet",
+    "artifactId": "qasr-qarun",
+    "name": "مغناطيس تذكاري «قصر قارون (ديونيسياس)»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "kalabsha-poster",
+    "artifactId": "kalabsha",
+    "name": "ملصق «معبد كلابشة»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "kalabsha-bookmark",
+    "artifactId": "kalabsha",
+    "name": "علامة كتاب «معبد كلابشة»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "kalabsha-magnet",
+    "artifactId": "kalabsha",
+    "name": "مغناطيس تذكاري «معبد كلابشة»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "mons-claudianus-poster",
+    "artifactId": "mons-claudianus",
+    "name": "ملصق «جبل كلوديانوس (محاجر رومانية)»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "mons-claudianus-bookmark",
+    "artifactId": "mons-claudianus",
+    "name": "علامة كتاب «جبل كلوديانوس (محاجر رومانية)»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "mons-claudianus-magnet",
+    "artifactId": "mons-claudianus",
+    "name": "مغناطيس تذكاري «جبل كلوديانوس (محاجر رومانية)»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "deir-el-hagar-poster",
+    "artifactId": "deir-el-hagar",
+    "name": "ملصق «معبد دير الحجر»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "deir-el-hagar-bookmark",
+    "artifactId": "deir-el-hagar",
+    "name": "علامة كتاب «معبد دير الحجر»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "deir-el-hagar-magnet",
+    "artifactId": "deir-el-hagar",
+    "name": "مغناطيس تذكاري «معبد دير الحجر»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "red-monastery-poster",
+    "artifactId": "red-monastery",
+    "name": "ملصق «الدير الأحمر»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "red-monastery-bookmark",
+    "artifactId": "red-monastery",
+    "name": "علامة كتاب «الدير الأحمر»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "red-monastery-magnet",
+    "artifactId": "red-monastery",
+    "name": "مغناطيس تذكاري «الدير الأحمر»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "white-monastery-poster",
+    "artifactId": "white-monastery",
+    "name": "ملصق «الدير الأبيض»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "white-monastery-bookmark",
+    "artifactId": "white-monastery",
+    "name": "علامة كتاب «الدير الأبيض»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "white-monastery-magnet",
+    "artifactId": "white-monastery",
+    "name": "مغناطيس تذكاري «الدير الأبيض»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "st-catherine-poster",
+    "artifactId": "st-catherine",
+    "name": "ملصق «دير سانت كاترين»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "st-catherine-bookmark",
+    "artifactId": "st-catherine",
+    "name": "علامة كتاب «دير سانت كاترين»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "st-catherine-magnet",
+    "artifactId": "st-catherine",
+    "name": "مغناطيس تذكاري «دير سانت كاترين»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "st-paul-monastery-poster",
+    "artifactId": "st-paul-monastery",
+    "name": "ملصق «دير الأنبا بولا»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "st-paul-monastery-bookmark",
+    "artifactId": "st-paul-monastery",
+    "name": "علامة كتاب «دير الأنبا بولا»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "st-paul-monastery-magnet",
+    "artifactId": "st-paul-monastery",
+    "name": "مغناطيس تذكاري «دير الأنبا بولا»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "cave-church-poster",
+    "artifactId": "cave-church",
+    "name": "ملصق «كنيسة سمعان الخراز (المقطم)»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "cave-church-bookmark",
+    "artifactId": "cave-church",
+    "name": "علامة كتاب «كنيسة سمعان الخراز (المقطم)»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "cave-church-magnet",
+    "artifactId": "cave-church",
+    "name": "مغناطيس تذكاري «كنيسة سمعان الخراز (المقطم)»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "st-barbara-poster",
+    "artifactId": "st-barbara",
+    "name": "ملصق «كنيسة الست بربارة»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "st-barbara-bookmark",
+    "artifactId": "st-barbara",
+    "name": "علامة كتاب «كنيسة الست بربارة»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "st-barbara-magnet",
+    "artifactId": "st-barbara",
+    "name": "مغناطيس تذكاري «كنيسة الست بربارة»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "al-aqmar-poster",
+    "artifactId": "al-aqmar",
+    "name": "ملصق «جامع الأقمر»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "al-aqmar-bookmark",
+    "artifactId": "al-aqmar",
+    "name": "علامة كتاب «جامع الأقمر»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "al-aqmar-magnet",
+    "artifactId": "al-aqmar",
+    "name": "مغناطيس تذكاري «جامع الأقمر»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "bab-zuweila-poster",
+    "artifactId": "bab-zuweila",
+    "name": "ملصق «باب زويلة»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "bab-zuweila-bookmark",
+    "artifactId": "bab-zuweila",
+    "name": "علامة كتاب «باب زويلة»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "bab-zuweila-magnet",
+    "artifactId": "bab-zuweila",
+    "name": "مغناطيس تذكاري «باب زويلة»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "bab-al-futuh-poster",
+    "artifactId": "bab-al-futuh",
+    "name": "ملصق «باب الفتوح»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "bab-al-futuh-bookmark",
+    "artifactId": "bab-al-futuh",
+    "name": "علامة كتاب «باب الفتوح»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "bab-al-futuh-magnet",
+    "artifactId": "bab-al-futuh",
+    "name": "مغناطيس تذكاري «باب الفتوح»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "muizz-street-poster",
+    "artifactId": "muizz-street",
+    "name": "ملصق «شارع المعز»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "muizz-street-bookmark",
+    "artifactId": "muizz-street",
+    "name": "علامة كتاب «شارع المعز»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "muizz-street-magnet",
+    "artifactId": "muizz-street",
+    "name": "مغناطيس تذكاري «شارع المعز»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "khan-el-khalili-poster",
+    "artifactId": "khan-el-khalili",
+    "name": "ملصق «خان الخليلي»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "khan-el-khalili-bookmark",
+    "artifactId": "khan-el-khalili",
+    "name": "علامة كتاب «خان الخليلي»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "khan-el-khalili-magnet",
+    "artifactId": "khan-el-khalili",
+    "name": "مغناطيس تذكاري «خان الخليلي»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "qalawun-complex-poster",
+    "artifactId": "qalawun-complex",
+    "name": "ملصق «مجمع السلطان قلاوون»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "qalawun-complex-bookmark",
+    "artifactId": "qalawun-complex",
+    "name": "علامة كتاب «مجمع السلطان قلاوون»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "qalawun-complex-magnet",
+    "artifactId": "qalawun-complex",
+    "name": "مغناطيس تذكاري «مجمع السلطان قلاوون»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "qaitbay-mosque-cairo-poster",
+    "artifactId": "qaitbay-mosque-cairo",
+    "name": "ملصق «مجمع السلطان قايتباي بالقرافة»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "qaitbay-mosque-cairo-bookmark",
+    "artifactId": "qaitbay-mosque-cairo",
+    "name": "علامة كتاب «مجمع السلطان قايتباي بالقرافة»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "qaitbay-mosque-cairo-magnet",
+    "artifactId": "qaitbay-mosque-cairo",
+    "name": "مغناطيس تذكاري «مجمع السلطان قايتباي بالقرافة»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "nilometer-poster",
+    "artifactId": "nilometer",
+    "name": "ملصق «مقياس النيل بالروضة»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "nilometer-bookmark",
+    "artifactId": "nilometer",
+    "name": "علامة كتاب «مقياس النيل بالروضة»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "nilometer-magnet",
+    "artifactId": "nilometer",
+    "name": "مغناطيس تذكاري «مقياس النيل بالروضة»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "al-mursi-poster",
+    "artifactId": "al-mursi",
+    "name": "ملصق «مسجد أبو العباس المرسي»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "al-mursi-bookmark",
+    "artifactId": "al-mursi",
+    "name": "علامة كتاب «مسجد أبو العباس المرسي»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "al-mursi-magnet",
+    "artifactId": "al-mursi",
+    "name": "مغناطيس تذكاري «مسجد أبو العباس المرسي»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "ras-el-tin-poster",
+    "artifactId": "ras-el-tin",
+    "name": "ملصق «قصر رأس التين»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "ras-el-tin-bookmark",
+    "artifactId": "ras-el-tin",
+    "name": "علامة كتاب «قصر رأس التين»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "ras-el-tin-magnet",
+    "artifactId": "ras-el-tin",
+    "name": "مغناطيس تذكاري «قصر رأس التين»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "koubbeh-poster",
+    "artifactId": "koubbeh",
+    "name": "ملصق «قصر القبة»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "koubbeh-bookmark",
+    "artifactId": "koubbeh",
+    "name": "علامة كتاب «قصر القبة»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "koubbeh-magnet",
+    "artifactId": "koubbeh",
+    "name": "مغناطيس تذكاري «قصر القبة»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "al-rifai-poster",
+    "artifactId": "al-rifai",
+    "name": "ملصق «مسجد الرفاعي»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "al-rifai-bookmark",
+    "artifactId": "al-rifai",
+    "name": "علامة كتاب «مسجد الرفاعي»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "al-rifai-magnet",
+    "artifactId": "al-rifai",
+    "name": "مغناطيس تذكاري «مسجد الرفاعي»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "cairo-university-poster",
+    "artifactId": "cairo-university",
+    "name": "ملصق «جامعة القاهرة (المبنى الرئيسي)»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "cairo-university-bookmark",
+    "artifactId": "cairo-university",
+    "name": "علامة كتاب «جامعة القاهرة (المبنى الرئيسي)»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "cairo-university-magnet",
+    "artifactId": "cairo-university",
+    "name": "مغناطيس تذكاري «جامعة القاهرة (المبنى الرئيسي)»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "alexandria-station-poster",
+    "artifactId": "alexandria-station",
+    "name": "ملصق «محطة مصر بالإسكندرية»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "alexandria-station-bookmark",
+    "artifactId": "alexandria-station",
+    "name": "علامة كتاب «محطة مصر بالإسكندرية»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "alexandria-station-magnet",
+    "artifactId": "alexandria-station",
+    "name": "مغناطيس تذكاري «محطة مصر بالإسكندرية»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "nubian-museum-poster",
+    "artifactId": "nubian-museum",
+    "name": "ملصق «المتحف النوبي»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "nubian-museum-bookmark",
+    "artifactId": "nubian-museum",
+    "name": "علامة كتاب «المتحف النوبي»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "nubian-museum-magnet",
+    "artifactId": "nubian-museum",
+    "name": "مغناطيس تذكاري «المتحف النوبي»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "unknown-soldier-poster",
+    "artifactId": "unknown-soldier",
+    "name": "ملصق «النصب التذكاري للجندي المجهول»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "unknown-soldier-bookmark",
+    "artifactId": "unknown-soldier",
+    "name": "علامة كتاب «النصب التذكاري للجندي المجهول»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "unknown-soldier-magnet",
+    "artifactId": "unknown-soldier",
+    "name": "مغناطيس تذكاري «النصب التذكاري للجندي المجهول»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "october-panorama-poster",
+    "artifactId": "october-panorama",
+    "name": "ملصق «بانوراما حرب أكتوبر»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "october-panorama-bookmark",
+    "artifactId": "october-panorama",
+    "name": "علامة كتاب «بانوراما حرب أكتوبر»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "october-panorama-magnet",
+    "artifactId": "october-panorama",
+    "name": "مغناطيس تذكاري «بانوراما حرب أكتوبر»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "alamein-museum-poster",
+    "artifactId": "alamein-museum",
+    "name": "ملصق «متحف العلمين الحربي»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "alamein-museum-bookmark",
+    "artifactId": "alamein-museum",
+    "name": "علامة كتاب «متحف العلمين الحربي»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "alamein-museum-magnet",
+    "artifactId": "alamein-museum",
+    "name": "مغناطيس تذكاري «متحف العلمين الحربي»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "al-azhar-park-poster",
+    "artifactId": "al-azhar-park",
+    "name": "ملصق «حديقة الأزهر»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "al-azhar-park-bookmark",
+    "artifactId": "al-azhar-park",
+    "name": "علامة كتاب «حديقة الأزهر»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "al-azhar-park-magnet",
+    "artifactId": "al-azhar-park",
+    "name": "مغناطيس تذكاري «حديقة الأزهر»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "fattah-aleem-poster",
+    "artifactId": "fattah-aleem",
+    "name": "ملصق «مسجد الفتاح العليم»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "fattah-aleem-bookmark",
+    "artifactId": "fattah-aleem",
+    "name": "علامة كتاب «مسجد الفتاح العليم»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "fattah-aleem-magnet",
+    "artifactId": "fattah-aleem",
+    "name": "مغناطيس تذكاري «مسجد الفتاح العليم»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "nativity-cathedral-poster",
+    "artifactId": "nativity-cathedral",
+    "name": "ملصق «كاتدرائية ميلاد المسيح»",
+    "price": 120,
+    "description": "ملصق يستلهم تفاصيل القطعة ويبرز طابعها الأثري.",
+    "icon": "🖼️",
+    "imageType": "poster"
+  },
+  {
+    "id": "nativity-cathedral-bookmark",
+    "artifactId": "nativity-cathedral",
+    "name": "علامة كتاب «كاتدرائية ميلاد المسيح»",
+    "price": 25,
+    "description": "علامة كتاب مستوحاة من تفاصيل القطعة.",
+    "icon": "🔖",
+    "imageType": "bookmark"
+  },
+  {
+    "id": "nativity-cathedral-magnet",
+    "artifactId": "nativity-cathedral",
+    "name": "مغناطيس تذكاري «كاتدرائية ميلاد المسيح»",
+    "price": 45,
+    "description": "مغناطيس تذكاري مستوحى من تفاصيل القطعة.",
+    "icon": "🏺",
+    "imageType": "magnet"
+  },
+  {
+    "id": "ginger-mummy-ring",
+    "artifactId": "ginger-mummy",
+    "name": "خاتم مستوحى من «المومياء ذات الشعر الأحمر (جينجر)»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "naqada-ring",
+    "artifactId": "naqada",
+    "name": "خاتم مستوحى من «فخار نقادة الأثري»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "hierakonpolis-ring",
+    "artifactId": "hierakonpolis",
+    "name": "خاتم مستوحى من «الكوم الأحمر (نخن)»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "merimde-ring",
+    "artifactId": "merimde",
+    "name": "خاتم مستوحى من «مريمدة بني سلامة»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "narmer-palette-ring",
+    "artifactId": "narmer-palette",
+    "name": "خاتم مستوحى من «لوحة نارمر»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "umm-el-qaab-ring",
+    "artifactId": "umm-el-qaab",
+    "name": "خاتم مستوحى من «مقابر الملوك الأوائل (أم القعاب)»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "saqqara-mastabas-ring",
+    "artifactId": "saqqara-mastabas",
+    "name": "خاتم مستوحى من «مصاطب سقارة المبكرة»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "great-pyramid-ring",
+    "artifactId": "great-pyramid",
+    "name": "خاتم مستوحى من «الهرم الأكبر (خوفو)»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "khafre-pyramid-ring",
+    "artifactId": "khafre-pyramid",
+    "name": "خاتم مستوحى من «هرم خفرع»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "menkaure-pyramid-ring",
+    "artifactId": "menkaure-pyramid",
+    "name": "خاتم مستوحى من «هرم منكاورع»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "great-sphinx-ring",
+    "artifactId": "great-sphinx",
+    "name": "خاتم مستوحى من «أبو الهول»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "step-pyramid-ring",
+    "artifactId": "step-pyramid",
+    "name": "خاتم مستوحى من «هرم زوسر المدرّج»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "bent-pyramid-ring",
+    "artifactId": "bent-pyramid",
+    "name": "خاتم مستوحى من «الهرم المنحني (سنفرو)»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "seated-scribe-ring",
+    "artifactId": "seated-scribe",
+    "name": "خاتم مستوحى من «الكاتب الجالس»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "mentuhotep-temple-ring",
+    "artifactId": "mentuhotep-temple",
+    "name": "خاتم مستوحى من «معبد منتوحتب الثاني»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "white-chapel-ring",
+    "artifactId": "white-chapel",
+    "name": "خاتم مستوحى من «المقصورة البيضاء (سنوسرت الأول)»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "hawara-pyramid-ring",
+    "artifactId": "hawara-pyramid",
+    "name": "خاتم مستوحى من «هرم أمنمحات الثالث بالهوارة»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "beni-hasan-ring",
+    "artifactId": "beni-hasan",
+    "name": "خاتم مستوحى من «مقابر بني حسن»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "karnak-ring",
+    "artifactId": "karnak",
+    "name": "خاتم مستوحى من «معبد الكرنك»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "luxor-temple-ring",
+    "artifactId": "luxor-temple",
+    "name": "خاتم مستوحى من «معبد الأقصر»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "valley-of-kings-ring",
+    "artifactId": "valley-of-kings",
+    "name": "خاتم مستوحى من «وادي الملوك»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "hatshepsut-temple-ring",
+    "artifactId": "hatshepsut-temple",
+    "name": "خاتم مستوحى من «معبد حتشبسوت»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "ramesseum-ring",
+    "artifactId": "ramesseum",
+    "name": "خاتم مستوحى من «الرمسيوم»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "medinet-habu-ring",
+    "artifactId": "medinet-habu",
+    "name": "خاتم مستوحى من «معبد مدينة هابو»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "abu-simbel-ring",
+    "artifactId": "abu-simbel",
+    "name": "خاتم مستوحى من «معبد أبو سمبل»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "tutankhamun-mask-ring",
+    "artifactId": "tutankhamun-mask",
+    "name": "خاتم مستوحى من «القناع الذهبي لتوت عنخ آمون»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "ramesses-ii-triad-ring",
+    "artifactId": "ramesses-ii-triad",
+    "name": "خاتم مستوحى من «رمسيس الثاني بين آمون وموت»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "luxor-obelisk-paris-ring",
+    "artifactId": "luxor-obelisk-paris",
+    "name": "خاتم مستوحى من «مسلة الأقصر (باريس)»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "cleopatras-needle-ring",
+    "artifactId": "cleopatras-needle",
+    "name": "خاتم مستوحى من «مسلة كليوباترا (لندن)»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "hibis-temple-ring",
+    "artifactId": "hibis-temple",
+    "name": "خاتم مستوحى من «معبد هيبس»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "siwa-aghurmi-ring",
+    "artifactId": "siwa-aghurmi",
+    "name": "خاتم مستوحى من «معبد آمون بسيوة (أغورمي)»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "sais-ring",
+    "artifactId": "sais",
+    "name": "خاتم مستوحى من «موقع صا الحجر (سايس)»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "rosetta-stone-ring",
+    "artifactId": "rosetta-stone",
+    "name": "خاتم مستوحى من «حجر رشيد»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "edfu-temple-ring",
+    "artifactId": "edfu-temple",
+    "name": "خاتم مستوحى من «معبد إدفو (حورس)»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "philae-temple-ring",
+    "artifactId": "philae-temple",
+    "name": "خاتم مستوحى من «معبد فيلة (إيزيس)»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "kom-ombo-ring",
+    "artifactId": "kom-ombo",
+    "name": "خاتم مستوحى من «معبد كوم أمبو»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "dendera-temple-ring",
+    "artifactId": "dendera-temple",
+    "name": "خاتم مستوحى من «معبد دندرة (حتحور)»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "dendera-zodiac-ring",
+    "artifactId": "dendera-zodiac",
+    "name": "خاتم مستوحى من «زودياك دندرة»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "petosiris-tomb-ring",
+    "artifactId": "petosiris-tomb",
+    "name": "خاتم مستوحى من «مقبرة بيتوزيريس»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "pompeys-pillar-ring",
+    "artifactId": "pompeys-pillar",
+    "name": "خاتم مستوحى من «عمود السواري»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "kom-el-shoqafa-ring",
+    "artifactId": "kom-el-shoqafa",
+    "name": "خاتم مستوحى من «كتاكومبات كوم الشقافة»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "kom-el-dikka-ring",
+    "artifactId": "kom-el-dikka",
+    "name": "خاتم مستوحى من «المسرح الروماني (كوم الدكة)»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "babylon-fortress-ring",
+    "artifactId": "babylon-fortress",
+    "name": "خاتم مستوحى من «حصن بابليون»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "bahariya-mummies-ring",
+    "artifactId": "bahariya-mummies",
+    "name": "خاتم مستوحى من «مومياوات الواحات البحرية (الوادي الذهبي)»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "hanging-church-ring",
+    "artifactId": "hanging-church",
+    "name": "خاتم مستوحى من «الكنيسة المعلّقة»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "abu-serga-ring",
+    "artifactId": "abu-serga",
+    "name": "خاتم مستوحى من «كنيسة أبو سرجة»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "coptic-museum-ring",
+    "artifactId": "coptic-museum",
+    "name": "خاتم مستوحى من «المتحف القبطي»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "wadi-natrun-ring",
+    "artifactId": "wadi-natrun",
+    "name": "خاتم مستوحى من «أديرة وادي النطرون»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "st-anthony-monastery-ring",
+    "artifactId": "st-anthony-monastery",
+    "name": "خاتم مستوحى من «دير الأنبا أنطونيوس»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "abu-mena-ring",
+    "artifactId": "abu-mena",
+    "name": "خاتم مستوحى من «مدينة أبو مينا الأثرية»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "amr-mosque-ring",
+    "artifactId": "amr-mosque",
+    "name": "خاتم مستوحى من «جامع عمرو بن العاص»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "ibn-tulun-ring",
+    "artifactId": "ibn-tulun",
+    "name": "خاتم مستوحى من «جامع أحمد بن طولون»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "al-azhar-mosque-ring",
+    "artifactId": "al-azhar-mosque",
+    "name": "خاتم مستوحى من «جامع الأزهر»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "al-hakim-mosque-ring",
+    "artifactId": "al-hakim-mosque",
+    "name": "خاتم مستوحى من «جامع الحاكم بأمر الله»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "saladin-citadel-ring",
+    "artifactId": "saladin-citadel",
+    "name": "خاتم مستوحى من «قلعة صلاح الدين»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "sultan-hassan-ring",
+    "artifactId": "sultan-hassan",
+    "name": "خاتم مستوحى من «مسجد ومدرسة السلطان حسن»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "qaitbay-citadel-ring",
+    "artifactId": "qaitbay-citadel",
+    "name": "خاتم مستوحى من «قلعة قايتباي»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "islamic-art-museum-ring",
+    "artifactId": "islamic-art-museum",
+    "name": "خاتم مستوحى من «متحف الفن الإسلامي»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "muhammad-ali-mosque-ring",
+    "artifactId": "muhammad-ali-mosque",
+    "name": "خاتم مستوحى من «مسجد محمد علي»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "abdeen-palace-ring",
+    "artifactId": "abdeen-palace",
+    "name": "خاتم مستوحى من «قصر عابدين»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "manial-palace-ring",
+    "artifactId": "manial-palace",
+    "name": "خاتم مستوحى من «قصر المنيل»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "montaza-palace-ring",
+    "artifactId": "montaza-palace",
+    "name": "خاتم مستوحى من «قصر المنتزه»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "egyptian-museum-tahrir-ring",
+    "artifactId": "egyptian-museum-tahrir",
+    "name": "خاتم مستوحى من «مبنى المتحف المصري بالتحرير (1902)»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "ramses-station-ring",
+    "artifactId": "ramses-station",
+    "name": "خاتم مستوحى من «محطة مصر (رمسيس)»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "suez-canal-1869-ring",
+    "artifactId": "suez-canal-1869",
+    "name": "خاتم مستوحى من «قناة السويس (افتُتحت 1869)»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "baron-empain-ring",
+    "artifactId": "baron-empain",
+    "name": "خاتم مستوحى من «قصر البارون إمبان»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "aswan-high-dam-ring",
+    "artifactId": "aswan-high-dam",
+    "name": "خاتم مستوحى من «السد العالي»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "new-suez-canal-ring",
+    "artifactId": "new-suez-canal",
+    "name": "خاتم مستوحى من «قناة السويس الجديدة»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "cairo-tower-ring",
+    "artifactId": "cairo-tower",
+    "name": "خاتم مستوحى من «برج القاهرة»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "cairo-opera-house-ring",
+    "artifactId": "cairo-opera-house",
+    "name": "خاتم مستوحى من «دار الأوبرا المصرية»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "bibliotheca-alexandrina-ring",
+    "artifactId": "bibliotheca-alexandrina",
+    "name": "خاتم مستوحى من «مكتبة الإسكندرية»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "nmec-ring",
+    "artifactId": "nmec",
+    "name": "خاتم مستوحى من «المتحف القومي للحضارة المصرية»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "grand-egyptian-museum-ring",
+    "artifactId": "grand-egyptian-museum",
+    "name": "خاتم مستوحى من «المتحف المصري الكبير»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "new-capital-ring",
+    "artifactId": "new-capital",
+    "name": "خاتم مستوحى من «العاصمة الإدارية الجديدة»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "maadi-ring",
+    "artifactId": "maadi",
+    "name": "خاتم مستوحى من «موقع المعادي (ما قبل الأسرات)»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "badari-ring",
+    "artifactId": "badari",
+    "name": "خاتم مستوحى من «حضارة البداري»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "nabta-playa-ring",
+    "artifactId": "nabta-playa",
+    "name": "خاتم مستوحى من «نبتة بلايا (دائرة الأحجار)»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "el-omari-ring",
+    "artifactId": "el-omari",
+    "name": "خاتم مستوحى من «موقع العمري»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "tarkhan-ring",
+    "artifactId": "tarkhan",
+    "name": "خاتم مستوحى من «جبانة ترخان»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "helwan-necropolis-ring",
+    "artifactId": "helwan-necropolis",
+    "name": "خاتم مستوحى من «جبانة حلوان (العصر العتيق)»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "shunet-el-zebib-ring",
+    "artifactId": "shunet-el-zebib",
+    "name": "خاتم مستوحى من «شونة الزبيب»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "abusir-ring",
+    "artifactId": "abusir",
+    "name": "خاتم مستوحى من «أهرامات أبو صير»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "meidum-ring",
+    "artifactId": "meidum",
+    "name": "خاتم مستوحى من «هرم ميدوم»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "red-pyramid-ring",
+    "artifactId": "red-pyramid",
+    "name": "خاتم مستوحى من «الهرم الأحمر (سنفرو)»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "unas-pyramid-ring",
+    "artifactId": "unas-pyramid",
+    "name": "خاتم مستوحى من «هرم أوناس»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "mastaba-ti-ring",
+    "artifactId": "mastaba-ti",
+    "name": "خاتم مستوحى من «مصطبة تي»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "mereruka-ring",
+    "artifactId": "mereruka",
+    "name": "خاتم مستوحى من «مصطبة مرروكا»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "solar-boat-ring",
+    "artifactId": "solar-boat",
+    "name": "خاتم مستوحى من «متحف مركب خوفو»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "lahun-ring",
+    "artifactId": "lahun",
+    "name": "خاتم مستوحى من «هرم اللاهون (سنوسرت الثاني)»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "medinet-madi-ring",
+    "artifactId": "medinet-madi",
+    "name": "خاتم مستوحى من «معبد مدينة ماضي»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "meir-tombs-ring",
+    "artifactId": "meir-tombs",
+    "name": "خاتم مستوحى من «مقابر مير»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "qubbet-el-hawa-ring",
+    "artifactId": "qubbet-el-hawa",
+    "name": "خاتم مستوحى من «مقابر قبة الهوا»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "nefertari-tomb-ring",
+    "artifactId": "nefertari-tomb",
+    "name": "خاتم مستوحى من «مقبرة نفرتاري»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "colossi-memnon-ring",
+    "artifactId": "colossi-memnon",
+    "name": "خاتم مستوحى من «تمثالا ممنون»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "deir-el-medina-ring",
+    "artifactId": "deir-el-medina",
+    "name": "خاتم مستوحى من «قرية دير المدينة»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "seti-abydos-ring",
+    "artifactId": "seti-abydos",
+    "name": "خاتم مستوحى من «معبد سيتي الأول بأبيدوس»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "amarna-ring",
+    "artifactId": "amarna",
+    "name": "خاتم مستوحى من «تل العمارنة (أخيتاتون)»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "luxor-museum-ring",
+    "artifactId": "luxor-museum",
+    "name": "خاتم مستوحى من «متحف الأقصر»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "younger-memnon-ring",
+    "artifactId": "younger-memnon",
+    "name": "خاتم مستوحى من «رأس رمسيس الثاني (ممنون الأصغر)»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "serapeum-saqqara-ring",
+    "artifactId": "serapeum-saqqara",
+    "name": "خاتم مستوحى من «سرابيوم سقارة»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "tell-basta-ring",
+    "artifactId": "tell-basta",
+    "name": "خاتم مستوحى من «تل بسطة (بوباستيس)»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "tanis-ring",
+    "artifactId": "tanis",
+    "name": "خاتم مستوحى من «صان الحجر (تانيس)»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "esna-temple-ring",
+    "artifactId": "esna-temple",
+    "name": "خاتم مستوحى من «معبد إسنا (خنوم)»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "greco-roman-museum-ring",
+    "artifactId": "greco-roman-museum",
+    "name": "خاتم مستوحى من «المتحف اليوناني الروماني»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "ashmunein-ring",
+    "artifactId": "ashmunein",
+    "name": "خاتم مستوحى من «الأشمونين (هرموبوليس)»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "qasr-qarun-ring",
+    "artifactId": "qasr-qarun",
+    "name": "خاتم مستوحى من «قصر قارون (ديونيسياس)»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "kalabsha-ring",
+    "artifactId": "kalabsha",
+    "name": "خاتم مستوحى من «معبد كلابشة»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "mons-claudianus-ring",
+    "artifactId": "mons-claudianus",
+    "name": "خاتم مستوحى من «جبل كلوديانوس (محاجر رومانية)»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "deir-el-hagar-ring",
+    "artifactId": "deir-el-hagar",
+    "name": "خاتم مستوحى من «معبد دير الحجر»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "red-monastery-ring",
+    "artifactId": "red-monastery",
+    "name": "خاتم مستوحى من «الدير الأحمر»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "white-monastery-ring",
+    "artifactId": "white-monastery",
+    "name": "خاتم مستوحى من «الدير الأبيض»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "st-catherine-ring",
+    "artifactId": "st-catherine",
+    "name": "خاتم مستوحى من «دير سانت كاترين»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "st-paul-monastery-ring",
+    "artifactId": "st-paul-monastery",
+    "name": "خاتم مستوحى من «دير الأنبا بولا»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "cave-church-ring",
+    "artifactId": "cave-church",
+    "name": "خاتم مستوحى من «كنيسة سمعان الخراز (المقطم)»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "st-barbara-ring",
+    "artifactId": "st-barbara",
+    "name": "خاتم مستوحى من «كنيسة الست بربارة»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "al-aqmar-ring",
+    "artifactId": "al-aqmar",
+    "name": "خاتم مستوحى من «جامع الأقمر»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "bab-zuweila-ring",
+    "artifactId": "bab-zuweila",
+    "name": "خاتم مستوحى من «باب زويلة»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "bab-al-futuh-ring",
+    "artifactId": "bab-al-futuh",
+    "name": "خاتم مستوحى من «باب الفتوح»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "muizz-street-ring",
+    "artifactId": "muizz-street",
+    "name": "خاتم مستوحى من «شارع المعز»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "khan-el-khalili-ring",
+    "artifactId": "khan-el-khalili",
+    "name": "خاتم مستوحى من «خان الخليلي»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "qalawun-complex-ring",
+    "artifactId": "qalawun-complex",
+    "name": "خاتم مستوحى من «مجمع السلطان قلاوون»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "qaitbay-mosque-cairo-ring",
+    "artifactId": "qaitbay-mosque-cairo",
+    "name": "خاتم مستوحى من «مجمع السلطان قايتباي بالقرافة»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "nilometer-ring",
+    "artifactId": "nilometer",
+    "name": "خاتم مستوحى من «مقياس النيل بالروضة»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "al-mursi-ring",
+    "artifactId": "al-mursi",
+    "name": "خاتم مستوحى من «مسجد أبو العباس المرسي»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "ras-el-tin-ring",
+    "artifactId": "ras-el-tin",
+    "name": "خاتم مستوحى من «قصر رأس التين»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "koubbeh-ring",
+    "artifactId": "koubbeh",
+    "name": "خاتم مستوحى من «قصر القبة»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "al-rifai-ring",
+    "artifactId": "al-rifai",
+    "name": "خاتم مستوحى من «مسجد الرفاعي»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "cairo-university-ring",
+    "artifactId": "cairo-university",
+    "name": "خاتم مستوحى من «جامعة القاهرة (المبنى الرئيسي)»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "alexandria-station-ring",
+    "artifactId": "alexandria-station",
+    "name": "خاتم مستوحى من «محطة مصر بالإسكندرية»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "nubian-museum-ring",
+    "artifactId": "nubian-museum",
+    "name": "خاتم مستوحى من «المتحف النوبي»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "unknown-soldier-ring",
+    "artifactId": "unknown-soldier",
+    "name": "خاتم مستوحى من «النصب التذكاري للجندي المجهول»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "october-panorama-ring",
+    "artifactId": "october-panorama",
+    "name": "خاتم مستوحى من «بانوراما حرب أكتوبر»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "alamein-museum-ring",
+    "artifactId": "alamein-museum",
+    "name": "خاتم مستوحى من «متحف العلمين الحربي»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "al-azhar-park-ring",
+    "artifactId": "al-azhar-park",
+    "name": "خاتم مستوحى من «حديقة الأزهر»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "fattah-aleem-ring",
+    "artifactId": "fattah-aleem",
+    "name": "خاتم مستوحى من «مسجد الفتاح العليم»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  },
+  {
+    "id": "nativity-cathedral-ring",
+    "artifactId": "nativity-cathedral",
+    "name": "خاتم مستوحى من «كاتدرائية ميلاد المسيح»",
+    "price": 180,
+    "description": "فكرة خاتم تذكاري مستوحاة من القطعة؛ صورة الخاتم للتوضيح وليست صورة منتج حقيقي.",
+    "icon": "💍",
+    "imageType": "ring"
+  }
+]
+

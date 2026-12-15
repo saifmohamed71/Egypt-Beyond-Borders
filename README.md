@@ -1,2 +1,36 @@
-# Egypt-Beyond-Borders
-An Arabic, RTL web experience for exploring Egypt’s historical eras, artifacts, and heritage sites through an interactive timeline, searchable catalog, and maps. Includes source-backed artifact details and a demo store, cart, and checkout flow.
+# مصر عبر العصور
+
+موقع من سبع صفحات، يحتفظ بالهوية اللونية الأصلية ويقسم وظائفه إلى ملفات واضحة يسهل توزيعها على الفريق.
+
+## توزيع الصفحات على ستة أعضاء
+
+1. **الرئيسية:** `index.html` مع `assets/css/home.css` و`assets/js/home.js`.
+2. **الخط الزمني:** `pages/eras.html` مع `assets/css/eras.css` و`assets/js/eras.js`.
+3. **الخريطة:** `pages/map.html` مع `assets/css/map.css` و`assets/js/map.js`.
+4. **القطع والمواقع:** `pages/artifacts.html` مع `assets/css/artifacts.css` و`assets/js/artifacts.js`.
+5. **تفاصيل القطع:** `pages/details.html` مع `assets/css/details.css` و`assets/js/details.js`.
+6. **المتجر:** `pages/store.html` مع `assets/css/store.css` و`assets/js/store.js`.
+7. **الفريق:** `pages/about.html` مع `assets/css/about.css`.
+
+## تنظيم الملفات
+
+- لكل صفحة HTML وCSS خاصة بها، وملفات JavaScript للصفحات التفاعلية فقط لتقليل الملفات والأسطر.
+- `assets/css/common.css` و`assets/js/common.js` يحتويان الأجزاء المشتركة، مثل الألوان وشريط التنقل وتحميل البيانات.
+- يشغّل الموقع ملف `assets/music/egyptian-war-song.mp3` صوتًا في الخلفية مع التكرار وزر تشغيل/إيقاف، ويحفظ موضع الأغنية وحالة التشغيل بين صفحات الموقع في التبويب نفسه. قد يمنع المتصفح التشغيل التلقائي حتى يتم الضغط على زر التشغيل مرة واحدة.
+- ملفات بيانات الموقع ومصادر الصور موجودة داخل `data/`.
+- صور القطع والمواقع محفوظة في `images/` باسم معرّف كل قطعة، وتُستخدم صور القطع نفسها بتصميمات الملصقات وعلامات الكتب والمغناطيس والخواتم. تتضمن `data/image-sources.json` أسماء المصورين وروابط المصادر والتراخيص لكل صورة.
+- صور الفريق الشخصية محفوظة في `images/team/private/`، والمجلد مستثنى من GitHub عبر `.gitignore`. للعرض المحلي تظهر الصور، وللنشر بعد إزالة الصور تظهر الرسوم البديلة. رسم زياد هو شعار Zedix الذي اختاره.
+- بعد تأكيد الطلب، يمكن عرض الفاتورة وطباعتها أو حفظها بصيغة PDF.
+
+## تشغيل الموقع
+
+لتشغيل الموقع: يُفتح مجلد المشروع عبر **Live Server** في Visual Studio Code، ثم تُفتح صفحة `index.html`. تحميل ملفات JSON والخريطة يحتاج اتصالًا بالإنترنت.
+
+
+
+
+
+
+
+
+

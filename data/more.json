@@ -1,0 +1,75 @@
+[
+{"id":"maadi","name":"موقع المعادي (ما قبل الأسرات)","period":"predynastic","country":"مصر","institution":"المعادي، القاهرة","foundAt":"القاهرة","position":[29.9600,31.2500]},
+{"id":"badari","name":"حضارة البداري","period":"predynastic","country":"مصر","institution":"أسيوط","foundAt":"البداري","position":[26.9833,31.4167]},
+{"id":"nabta-playa","name":"نبتة بلايا (دائرة الأحجار)","period":"predynastic","country":"مصر","institution":"الصحراء الغربية، أسوان","foundAt":"نبتة بلايا","position":[22.5000,30.7333]},
+{"id":"el-omari","name":"موقع العمري","period":"predynastic","country":"مصر","institution":"حلوان، القاهرة","foundAt":"حلوان","position":[29.8667,31.3000]},
+
+{"id":"tarkhan","name":"جبانة ترخان","period":"early","country":"مصر","institution":"الجيزة","foundAt":"ترخان","position":[29.4500,31.2833]},
+{"id":"helwan-necropolis","name":"جبانة حلوان (العصر العتيق)","period":"early","country":"مصر","institution":"حلوان، القاهرة","foundAt":"حلوان","position":[29.8500,31.3333]},
+{"id":"shunet-el-zebib","name":"شونة الزبيب","period":"early","country":"مصر","institution":"أبيدوس، سوهاج","foundAt":"أبيدوس","position":[26.1850,31.9100]},
+
+{"id":"abusir","name":"أهرامات أبو صير","period":"old","country":"مصر","institution":"الجيزة","foundAt":"أبو صير","position":[29.8978,31.2036]},
+{"id":"meidum","name":"هرم ميدوم","period":"old","country":"مصر","institution":"بني سويف","foundAt":"ميدوم","position":[29.3883,31.1569]},
+{"id":"red-pyramid","name":"الهرم الأحمر (سنفرو)","period":"old","country":"مصر","institution":"دهشور، الجيزة","foundAt":"دهشور","position":[29.8089,31.2058]},
+{"id":"unas-pyramid","name":"هرم أوناس","period":"old","country":"مصر","institution":"سقارة، الجيزة","foundAt":"سقارة","position":[29.8667,31.2167]},
+{"id":"mastaba-ti","name":"مصطبة تي","period":"old","country":"مصر","institution":"سقارة، الجيزة","foundAt":"سقارة","position":[29.8714,31.2186]},
+{"id":"mereruka","name":"مصطبة مرروكا","period":"old","country":"مصر","institution":"سقارة، الجيزة","foundAt":"سقارة","position":[29.8730,31.2170]},
+{"id":"solar-boat","name":"متحف مركب خوفو","period":"old","country":"مصر","institution":"هضبة الجيزة","foundAt":"الجيزة","position":[29.9786,31.1334]},
+
+{"id":"lahun","name":"هرم اللاهون (سنوسرت الثاني)","period":"middle","country":"مصر","institution":"الفيوم","foundAt":"اللاهون","position":[29.2367,30.9783]},
+{"id":"medinet-madi","name":"معبد مدينة ماضي","period":"middle","country":"مصر","institution":"الفيوم","foundAt":"مدينة ماضي","position":[29.2833,30.6333]},
+{"id":"meir-tombs","name":"مقابر مير","period":"middle","country":"مصر","institution":"أسيوط","foundAt":"مير","position":[27.4500,30.7167]},
+{"id":"qubbet-el-hawa","name":"مقابر قبة الهوا","period":"middle","country":"مصر","institution":"أسوان","foundAt":"أسوان","position":[24.1100,32.8800]},
+
+{"id":"nefertari-tomb","name":"مقبرة نفرتاري","period":"new","country":"مصر","institution":"وادي الملكات، الأقصر","foundAt":"طيبة","position":[25.7283,32.5917]},
+{"id":"colossi-memnon","name":"تمثالا ممنون","period":"new","country":"مصر","institution":"البر الغربي، الأقصر","foundAt":"طيبة","position":[25.7206,32.6104]},
+{"id":"deir-el-medina","name":"قرية دير المدينة","period":"new","country":"مصر","institution":"البر الغربي، الأقصر","foundAt":"طيبة","position":[25.7283,32.6014]},
+{"id":"seti-abydos","name":"معبد سيتي الأول بأبيدوس","period":"new","country":"مصر","institution":"سوهاج","foundAt":"أبيدوس","position":[26.1853,31.9189]},
+{"id":"amarna","name":"تل العمارنة (أخيتاتون)","period":"new","country":"مصر","institution":"المنيا","foundAt":"العمارنة","position":[27.6439,30.9014]},
+{"id":"luxor-museum","name":"متحف الأقصر","period":"new","country":"مصر","institution":"الأقصر","foundAt":"الأقصر","position":[25.7000,32.6400]},
+{"id":"younger-memnon","name":"رأس رمسيس الثاني (ممنون الأصغر)","period":"new","country":"بريطانيا","institution":"British Museum","foundAt":"الرمسيوم، طيبة","position":[51.5194,-0.1270],"originPosition":[25.7279,32.6107]},
+
+{"id":"serapeum-saqqara","name":"سرابيوم سقارة","period":"late","country":"مصر","institution":"سقارة، الجيزة","foundAt":"سقارة","position":[29.8731,31.2125]},
+{"id":"tell-basta","name":"تل بسطة (بوباستيس)","period":"late","country":"مصر","institution":"الشرقية","foundAt":"الزقازيق","position":[30.5667,31.5167]},
+{"id":"tanis","name":"صان الحجر (تانيس)","period":"late","country":"مصر","institution":"الشرقية","foundAt":"صان الحجر","position":[30.9769,31.8800]},
+
+{"id":"esna-temple","name":"معبد إسنا (خنوم)","period":"ptolemaic","country":"مصر","institution":"الأقصر","foundAt":"إسنا","position":[25.2933,32.5550]},
+{"id":"greco-roman-museum","name":"المتحف اليوناني الروماني","period":"ptolemaic","country":"مصر","institution":"الإسكندرية","foundAt":"الإسكندرية","position":[31.1984,29.9078]},
+{"id":"ashmunein","name":"الأشمونين (هرموبوليس)","period":"ptolemaic","country":"مصر","institution":"المنيا","foundAt":"الأشمونين","position":[27.7833,30.8000]},
+{"id":"qasr-qarun","name":"قصر قارون (ديونيسياس)","period":"ptolemaic","country":"مصر","institution":"الفيوم","foundAt":"الفيوم","position":[29.4833,30.6333]},
+
+{"id":"kalabsha","name":"معبد كلابشة","period":"roman","country":"مصر","institution":"أسوان","foundAt":"كلابشة","position":[23.9667,32.8667]},
+{"id":"mons-claudianus","name":"جبل كلوديانوس (محاجر رومانية)","period":"roman","country":"مصر","institution":"الصحراء الشرقية","foundAt":"البحر الأحمر","position":[26.7667,33.4833]},
+{"id":"deir-el-hagar","name":"معبد دير الحجر","period":"roman","country":"مصر","institution":"الواحة الداخلة","foundAt":"الداخلة","position":[25.6833,29.0000]},
+
+{"id":"red-monastery","name":"الدير الأحمر","period":"coptic","country":"مصر","institution":"سوهاج","foundAt":"سوهاج","position":[26.5193,31.6857]},
+{"id":"white-monastery","name":"الدير الأبيض","period":"coptic","country":"مصر","institution":"سوهاج","foundAt":"سوهاج","position":[26.5139,31.6803]},
+{"id":"st-catherine","name":"دير سانت كاترين","period":"coptic","country":"مصر","institution":"جنوب سيناء","foundAt":"سيناء","position":[28.5560,33.9760]},
+{"id":"st-paul-monastery","name":"دير الأنبا بولا","period":"coptic","country":"مصر","institution":"البحر الأحمر","foundAt":"الصحراء الشرقية","position":[28.8700,32.5600]},
+{"id":"cave-church","name":"كنيسة سمعان الخراز (المقطم)","period":"coptic","country":"مصر","institution":"القاهرة","foundAt":"المقطم","position":[30.0206,31.2977]},
+{"id":"st-barbara","name":"كنيسة الست بربارة","period":"coptic","country":"مصر","institution":"مصر القديمة، القاهرة","foundAt":"القاهرة","position":[30.0053,31.2299]},
+
+{"id":"al-aqmar","name":"جامع الأقمر","period":"islamic","country":"مصر","institution":"القاهرة الفاطمية","foundAt":"القاهرة","position":[30.0527,31.2625]},
+{"id":"bab-zuweila","name":"باب زويلة","period":"islamic","country":"مصر","institution":"القاهرة الفاطمية","foundAt":"القاهرة","position":[30.0425,31.2610]},
+{"id":"bab-al-futuh","name":"باب الفتوح","period":"islamic","country":"مصر","institution":"القاهرة الفاطمية","foundAt":"القاهرة","position":[30.0556,31.2630]},
+{"id":"muizz-street","name":"شارع المعز","period":"islamic","country":"مصر","institution":"القاهرة الفاطمية","foundAt":"القاهرة","position":[30.0510,31.2625]},
+{"id":"khan-el-khalili","name":"خان الخليلي","period":"islamic","country":"مصر","institution":"القاهرة الفاطمية","foundAt":"القاهرة","position":[30.0478,31.2622]},
+{"id":"qalawun-complex","name":"مجمع السلطان قلاوون","period":"islamic","country":"مصر","institution":"القاهرة الفاطمية","foundAt":"القاهرة","position":[30.0516,31.2627]},
+{"id":"qaitbay-mosque-cairo","name":"مجمع السلطان قايتباي بالقرافة","period":"islamic","country":"مصر","institution":"القاهرة","foundAt":"القاهرة","position":[30.0431,31.2754]},
+{"id":"nilometer","name":"مقياس النيل بالروضة","period":"islamic","country":"مصر","institution":"جزيرة الروضة، القاهرة","foundAt":"القاهرة","position":[30.0070,31.2297]},
+{"id":"al-mursi","name":"مسجد أبو العباس المرسي","period":"islamic","country":"مصر","institution":"الإسكندرية","foundAt":"الإسكندرية","position":[31.2072,29.8847]},
+
+{"id":"ras-el-tin","name":"قصر رأس التين","period":"alawite","country":"مصر","institution":"الإسكندرية","foundAt":"الإسكندرية","position":[31.1980,29.8736]},
+{"id":"koubbeh","name":"قصر القبة","period":"alawite","country":"مصر","institution":"القاهرة","foundAt":"القاهرة","position":[30.1167,31.2833]},
+{"id":"al-rifai","name":"مسجد الرفاعي","period":"alawite","country":"مصر","institution":"القاهرة","foundAt":"القاهرة","position":[30.0320,31.2570]},
+{"id":"cairo-university","name":"جامعة القاهرة (المبنى الرئيسي)","period":"alawite","country":"مصر","institution":"الجيزة","foundAt":"الجيزة","position":[30.0262,31.2090]},
+{"id":"alexandria-station","name":"محطة مصر بالإسكندرية","period":"alawite","country":"مصر","institution":"الإسكندرية","foundAt":"الإسكندرية","position":[31.1925,29.9031]},
+
+{"id":"nubian-museum","name":"المتحف النوبي","period":"modern","country":"مصر","institution":"أسوان","foundAt":"أسوان","position":[24.0850,32.8890]},
+{"id":"unknown-soldier","name":"النصب التذكاري للجندي المجهول","period":"modern","country":"مصر","institution":"مدينة نصر، القاهرة","foundAt":"القاهرة","position":[30.0690,31.3300]},
+{"id":"october-panorama","name":"بانوراما حرب أكتوبر","period":"modern","country":"مصر","institution":"مدينة نصر، القاهرة","foundAt":"القاهرة","position":[30.0788,31.3302]},
+{"id":"alamein-museum","name":"متحف العلمين الحربي","period":"modern","country":"مصر","institution":"مطروح","foundAt":"العلمين","position":[30.8333,28.9500]},
+{"id":"al-azhar-park","name":"حديقة الأزهر","period":"modern","country":"مصر","institution":"القاهرة","foundAt":"القاهرة","position":[30.0409,31.2625]},
+{"id":"fattah-aleem","name":"مسجد الفتاح العليم","period":"modern","country":"مصر","institution":"العاصمة الإدارية الجديدة","foundAt":"العاصمة الإدارية","position":[30.0200,31.7300]},
+{"id":"nativity-cathedral","name":"كاتدرائية ميلاد المسيح","period":"modern","country":"مصر","institution":"العاصمة الإدارية الجديدة","foundAt":"العاصمة الإدارية","position":[30.0250,31.7400]}
+]

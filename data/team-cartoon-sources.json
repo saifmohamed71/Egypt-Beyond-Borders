@@ -1,0 +1,34 @@
+{
+  "powerpuff-blossom": {
+    "file": "images/team/public/powerpuff-blossom.svg",
+    "title": "Blossom flying (Powerpuff Girls 2016 reboot).svg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blossom_flying_(Powerpuff_Girls_2016_reboot).svg",
+    "author": "Cartoon Network (official Scratch account)",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "powerpuff-bubbles": {
+    "file": "images/team/public/powerpuff-bubbles.svg",
+    "title": "Bubbles flying (Powerpuff Girls 2016 reboot).svg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bubbles_flying_(Powerpuff_Girls_2016_reboot).svg",
+    "author": "Cartoon Network (official Scratch account)",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "powerpuff-buttercup": {
+    "file": "images/team/public/powerpuff-buttercup.svg",
+    "title": "Buttercup flying (Powerpuff Girls 2016 reboot).svg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buttercup_flying_(Powerpuff_Girls_2016_reboot).svg",
+    "author": "Cartoon Network (official Scratch account)",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "ben-ten": {
+    "file": "images/team/public/ben-ten.svg",
+    "title": "Ben Tennyson (Ben 10 2016 reboot).svg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ben_Tennyson_(Ben_10_2016_reboot).svg",
+    "author": "Cartoon Network (official Scratch account)",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+}
